@@ -1,0 +1,10 @@
+# CoinBot - Crypto Arbitrage Telegram Bot
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.log
+*.db
+.idea/
+.vscode/
